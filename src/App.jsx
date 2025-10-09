@@ -1,5 +1,6 @@
 import './App.css'
 import CoffeeList from './CoffeeList';
+import FilterMenu from './FilterMenu';
 function App() {
   const coffeeData = [
     { id: 1, name: "Expresso", typ: "Expresso", opis: "Mala kawa", nowosc: true },
@@ -11,6 +12,7 @@ function App() {
   return (
     <>
       <h1>Menu Kawirni</h1>
+      <FilterMenu/>
       <CoffeeList list={coffeeData}/>
     </>
   )
