@@ -1,4 +1,5 @@
 import CoffeeCard from "./CoffeeCard";
+import "./CoffeeList.css"
 
 function CoffeeList({ list }){
     return(

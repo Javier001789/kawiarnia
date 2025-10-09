@@ -1,8 +1,9 @@
-.Coffee-Card{
+.coffee-card{
     border-radius: 12px;
     box-shadow: 6px, ;
     margin: 12px;
     padding: 0px 12px;
-    background-color: aquamarine;
+    background-color: rgb(202, 226, 115);
     width: 300px;
+    box-shadow: 10px 10px 5px rgb(0, 228, 159);
 }

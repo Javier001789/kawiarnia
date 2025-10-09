@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import './App.css'
 import CoffeeList from './CoffeeList';
 import FilterMenu from './FilterMenu';
@@ -9,11 +10,23 @@ function App() {
     { id: 4, name: "Cold Kawa", typ: "Cold Kawa", opis: "Mala kawa", nowosc: true },
   ];
 
+const [ChosenFilter, SetChosenFilter] = useState("all")
+
+function handleFiltresChoice(type) {
+  console.log("stan zmiany na" + type)
+  SetChosenFilter(type)
+}
+const filtereData = () =>{
+  coffeeData.filter ((coffee) => coffee.type === ChosenFilter)
+}
+
+
   return (
+    
     <>
       <h1>Menu Kawirni</h1>
-      <FilterMenu/>
-      <CoffeeList list={coffeeData}/>
+      <FilterMenu choseFilter= {handleFiltresChoice}/>
+      <CoffeeList list={filtereData}/>
     </>
   )
 }
