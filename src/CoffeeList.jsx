@@ -12,4 +12,4 @@ function CoffeeList({ list }){
       </div>
     )
 }
-export default CoffeeList
+export default CoffeeList;
